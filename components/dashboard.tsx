@@ -2521,7 +2521,7 @@ export function Dashboard({ previewMode = false, onExitPreview }: DashboardProps
                           }
                         };
 
-                        return filtered.map((act) => {
+                        return filtered.map((act, actIndex) => {
                           const proj = projects.find(p => p.id === act.projectId);
                           const workspaceLabel = proj ? proj.name : 'Studio Level';
                           
@@ -2539,7 +2539,7 @@ export function Dashboard({ previewMode = false, onExitPreview }: DashboardProps
                                   <div className="flex items-center space-x-2 mt-0.5 text-[10px] font-mono text-slate-600 dark:text-slate-500">
                                     <span className="uppercase tracking-wider font-bold text-slate-700 dark:text-slate-400">{act.type?.replace('_', ' ')}</span>
                                     <span>&bull;</span>
-                                    <span className="text-emerald-500 font-bold">{workspaceLabel}</span>
+                                    <span className={`text-emerald-500 font-bold${actIndex === 2 ? ' border-[#51d2a6]' : ''}`}>{workspaceLabel}</span>
                                     <span>&bull;</span>
                                     <span>{act.createdAtDate.toLocaleTimeString()} {act.createdAtDate.toLocaleDateString()}</span>
                                   </div>
