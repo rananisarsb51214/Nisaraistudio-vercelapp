@@ -56,7 +56,7 @@ const firebaseConfig = {
 
 const firestoreDatabaseId =
   (useEnvConfig && readEnv('NEXT_PUBLIC_FIREBASE_DATABASE_ID', 'VITE_FIREBASE_DATABASE_ID')) ||
-  firebaseAppletConfig.firestoreDatabaseId;
+  (firebaseAppletConfig as { firestoreDatabaseId?: string }).firestoreDatabaseId;
 
 export const FIREBASE_META = {
   projectId: firebaseConfig.projectId || DEFAULT_PROJECT_ID,

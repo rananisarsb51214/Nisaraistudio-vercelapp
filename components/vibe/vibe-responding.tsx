@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { 
-  Bot, MessageSquare, Sliders, Share2, Database, Sparkles, BarChart3, Cpu, Settings, RefreshCw 
+  Bot, MessageSquare, Sliders, Share2, Database, Sparkles, BarChart3, Cpu, Settings, RefreshCw, UploadCloud 
 } from 'lucide-react';
 
 import { VibeOverview } from './vibe-overview';
@@ -14,6 +14,7 @@ import { VibeBrand } from './vibe-brand';
 import { VibeAnalytics } from './vibe-analytics';
 import { VibeSimulator } from './vibe-simulator';
 import { VibeSettingsView } from './vibe-settings';
+import { VibeYouTubeUploader } from './vibe-youtube-uploader';
 
 import { 
   Conversation, ConversationMessage, SocialAccount, AutomationRule, 
@@ -346,6 +347,7 @@ export function VibeResponding() {
     { id: 'inbox', label: 'Unified Inbox', icon: MessageSquare },
     { id: 'rules', label: 'Automation Rules', icon: Sliders },
     { id: 'accounts', label: 'Social Accounts', icon: Share2 },
+    { id: 'youtube_upload', label: 'YouTube Upload', icon: UploadCloud },
     { id: 'queue', label: 'Content Queue', icon: Database },
     { id: 'brand', label: 'Brand Voice', icon: Sparkles },
     { id: 'analytics', label: 'Analytics', icon: BarChart3 },
@@ -418,6 +420,10 @@ export function VibeResponding() {
           onDisconnectAccount={handleDisconnectAccount}
           loading={loading}
         />
+      )}
+
+      {activeTab === 'youtube_upload' && (
+        <VibeYouTubeUploader />
       )}
 
       {activeTab === 'queue' && (
