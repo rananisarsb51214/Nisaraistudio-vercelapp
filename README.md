@@ -279,6 +279,26 @@ Nisar AI Studio includes a powerful AI-driven YouTube Automation system designed
 - Vercel
 
 ### Status
-🚧 In Developmentgit add .
-git commit -m "feat: add YouTube Automation module documentation"
-git push origin main
+In active development.
+
+---
+
+## Live Web App: Nisar AI Studio — Super AI Tool Box
+
+**Build Smarter. Automate Better. Create More.**
+
+Try all 10+ production AI tools live on **[Nisar AI Studio](https://nisaraistudio.vercel.app)**:
+
+- **[AI Article Writer](https://nisaraistudio.vercel.app/tools/ai-article-writer)** — Generate SEO-optimized long-form articles and blog posts.
+- **[AI SEO Title & Metadata Generator](https://nisaraistudio.vercel.app/tools/seo-title-metadata)** — Craft high-CTR page titles and SERP meta descriptions.
+- **[Autonomous Coding Agent](https://nisaraistudio.vercel.app/tools/autonomous-coding-agent)** — Build and debug Next.js, TypeScript, and Python features faster.
+- **[AI Code Reviewer & Optimizer](https://nisaraistudio.vercel.app/tools/ai-code-reviewer)** — Refactor code and catch performance bottlenecks automatically.
+- **[Backlink Auto-Detect](https://nisaraistudio.vercel.app/tools/backlink-auto-detect)** — Monitor and analyze backlinks in real time.
+- **[Real-Time Affiliate Link Converter](https://nisaraistudio.vercel.app/tools/affiliate-link-converter)** — Convert product URLs into tracked affiliate links instantly.
+- **[Hashtag Generator](https://nisaraistudio.vercel.app/tools/hashtag-generator)** — Discover tiered hashtags for TikTok, Instagram, and YouTube Shorts.
+- **[Visual Studio Prompt Engine](https://nisaraistudio.vercel.app/tools/ai-image-prompt-engine)** — Craft studio-grade visual and thumbnail prompts.
+
+- Explore all tools: https://nisaraistudio.vercel.app/tools
+- Agent Skill Spec: `skills/super-ai-toolbox/SKILL.md`
+- GitHub Open Source: https://github.com/rananisarsb51214
+

@@ -42,12 +42,18 @@ export default async function ToolsIndexPage({
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
             Run 10 specialized streaming Gemini tools with 10 daily free AI credits, or open the persistent-memory Gemini Agent Chatbot.
           </p>
-          <div className="pt-1">
+          <div className="pt-1 flex flex-wrap items-center gap-3">
             <Link
               href="/guides/build-website-seo-meta-tags-ai"
               className="inline-flex items-center gap-2 rounded-xl border border-indigo-200 dark:border-[#00D9FF]/30 bg-indigo-50/70 dark:bg-[#0B0F19] black:bg-[#0a0a0a] px-3.5 py-2 text-xs font-semibold text-indigo-700 dark:text-[#00D9FF] hover:opacity-90 transition"
             >
               <span>Guide: How to Build a Website &amp; Generate SEO Meta Tags with AI &rarr;</span>
+            </Link>
+            <Link
+              href="/skills"
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#0B0F19] black:bg-[#0a0a0a] px-3.5 py-2 text-xs font-semibold text-slate-800 dark:text-slate-200 hover:border-[#00D9FF] transition"
+            >
+              <span>Agent Skills Hub &amp; Launch Pack &rarr;</span>
             </Link>
           </div>
         </div>

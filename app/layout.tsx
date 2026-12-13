@@ -99,6 +99,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
           rel="stylesheet"
         />
+        <script
+          async
+          src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8918609159122844"
+          crossOrigin="anonymous"
+        />
       </head>
       <body className="bg-slate-50 text-slate-950 dark:bg-[#050811] black:bg-black dark:text-slate-100 black:text-neutral-100 font-sans antialiased transition-colors duration-150">
         <JsonLd />

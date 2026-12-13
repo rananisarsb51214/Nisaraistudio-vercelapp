@@ -31,6 +31,12 @@ export function ToolPageNav() {
           AI Tools
         </Link>
         <Link
+          href="/skills"
+          className="hover:text-slate-950 dark:hover:text-[#00D9FF] transition whitespace-nowrap shrink-0"
+        >
+          Skills Hub
+        </Link>
+        <Link
           href="/chatbot"
           className="hover:text-slate-950 dark:hover:text-[#00D9FF] transition whitespace-nowrap shrink-0"
         >

@@ -9,6 +9,7 @@ import { Login } from '../components/login';
 import { Dashboard } from '../components/dashboard';
 import { LeadForm } from '../components/lead-form';
 import { ThemeSwitcher } from '../components/theme-switcher';
+import { EcosystemToolsSection } from '../components/ecosystem-tools-section';
 import { Shield, Cpu, RefreshCw, LayoutDashboard, Sparkles, Bot, ArrowRight, ExternalLink, Leaf } from 'lucide-react';
 import {
   GOOGLE_AI_STUDIO_APP_URL,
@@ -225,11 +226,14 @@ export default function Home() {
             <div className="pt-2 border-t border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-center gap-4 text-[11px] font-mono text-slate-500">
               <Link href="/pricing" className="hover:text-slate-900 dark:hover:text-[#00D9FF]">Pricing</Link>
               <Link href="/about" className="hover:text-slate-900 dark:hover:text-[#00D9FF]">About</Link>
+              <Link href="/privacy" className="hover:text-slate-900 dark:hover:text-[#00D9FF]">Privacy</Link>
               <Link href="/contact" className="hover:text-slate-900 dark:hover:text-[#00D9FF]">Contact</Link>
               <span>&copy; {new Date().getFullYear()} Nisar AI Studio</span>
             </div>
           </div>
         </div>
+
+        <EcosystemToolsSection />
       </div>
     </div>
   );

@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ExternalLink, MapPin } from 'lucide-react';
 import { ToolPageNav } from '@/components/tools/ToolPageNav';
+import { SystemHealthCard } from '@/components/system-health-card';
 import {
   BRAND_DESCRIPTION,
   BRAND_NAME,
@@ -99,11 +100,19 @@ export default function AboutPage() {
             <Link href="/tools" className="text-indigo-700 dark:text-[#00D9FF] hover:underline">
               Explore All 10 AI Tools
             </Link>
+            <Link href="/skills" className="text-indigo-700 dark:text-[#00D9FF] hover:underline">
+              Agent Skills Hub
+            </Link>
             <Link href="/pricing" className="text-indigo-700 dark:text-[#00D9FF] hover:underline">
               View Billing Plans
             </Link>
+            <Link href="/privacy" className="text-indigo-700 dark:text-[#00D9FF] hover:underline">
+              Privacy Policy
+            </Link>
           </div>
         </div>
+
+        <SystemHealthCard />
       </main>
     </div>
   );
