@@ -6,9 +6,9 @@ import { TOOLS_CATALOG_10 } from '@/lib/seo/tools-catalog-10';
 import { BRAND_NAME, BRAND_TAGLINE, SITE_URL } from '@/lib/seo/site-config';
 
 export const metadata: Metadata = {
-  title: 'Super AI Tool Box — All 10 AI Tools',
+  title: 'Super AI Tool Box — All 12 AI Tools',
   description:
-    'Explore all 10 Gemini-powered AI tools inside Nisar AI Studio: AI Article Writer, SEO Metadata, Hashtag Generator, Autonomous Coding Agent, Code Reviewer, Backlink Auto-Detect, and Affiliate Link Converter.',
+    'Explore all 12 Gemini-powered AI tools inside Nisar AI Studio: AI Article Writer, SEO Metadata, Hashtag Generator, YouTube Script Writer, Prompt Generator, Autonomous Coding Agent, Code Reviewer, Backlink Auto-Detect, and Affiliate Link Converter.',
   alternates: {
     canonical: '/tools',
   },
@@ -40,7 +40,7 @@ export default async function ToolsIndexPage({
             Super AI Tool Box Directory
           </h1>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-300 leading-relaxed">
-            Run 10 specialized streaming Gemini tools with 10 daily free AI credits, or open the persistent-memory Gemini Agent Chatbot.
+            Run 12 specialized streaming Gemini tools with 10 daily free AI credits, or open the persistent-memory Gemini Agent Chatbot.
           </p>
           <div className="pt-1 flex flex-wrap items-center gap-3">
             <Link

@@ -1,7 +1,7 @@
-export const VERCEL_PRODUCTION_URL = 'https://nisaraistudiovercel-app.vercel.app/';
+export const VERCEL_PRODUCTION_URL = 'https://nisaraistudio.vercel.app/';
 
 export const SITE_URL =
-  (process.env.NEXT_PUBLIC_SITE_URL || 'https://nisaraistudiovercel-app.vercel.app').replace(
+  (process.env.NEXT_PUBLIC_SITE_URL || 'https://nisaraistudio.vercel.app').replace(
     /\/+$/,
     ''
   );

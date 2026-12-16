@@ -84,6 +84,24 @@ export const AGENT_SKILLS_LIST: AgentSkillEntry[] = [
     liveUrl: `${NISAR_STUDIO_LIVE_URL}/tools/ai-image-prompt-engine`,
     tags: ['Visual Prompts', 'Thumbnails', 'Ad Creative'],
   },
+  {
+    id: 'youtube-script-writer',
+    name: 'YouTube Script & Hook Writer',
+    category: 'Video & YouTube',
+    summary: 'Write retention-focused YouTube hooks, timestamped video scripts, B-roll cues, and CTAs.',
+    toolSlug: 'youtube-script-writer',
+    liveUrl: `${NISAR_STUDIO_LIVE_URL}/tools/youtube-script-writer`,
+    tags: ['YouTube', 'Scripts', 'Retention Hooks'],
+  },
+  {
+    id: 'prompt-generator',
+    name: 'AI Prompt Engineer & Generator',
+    category: 'Prompt Engineering',
+    summary: 'Turn rough ideas into structured system prompts with strict guardrails and output formats.',
+    toolSlug: 'prompt-generator',
+    liveUrl: `${NISAR_STUDIO_LIVE_URL}/tools/prompt-generator`,
+    tags: ['System Prompts', 'Agents', 'Optimization'],
+  },
 ];
 
 export const SKILL_MARKDOWN_BUNDLE = `## Live Web App: Nisar AI Studio — Super AI Tool Box
@@ -100,6 +118,8 @@ Try all 10+ production AI tools live on **[Nisar AI Studio](${NISAR_STUDIO_LIVE_
 - **[Real-Time Affiliate Link Converter](${NISAR_STUDIO_LIVE_URL}/tools/affiliate-link-converter)** — Convert product URLs into tracked affiliate links instantly.
 - **[Hashtag Generator](${NISAR_STUDIO_LIVE_URL}/tools/hashtag-generator)** — Discover tiered hashtags for Reels, TikTok, and YouTube Shorts.
 - **[Visual Studio Prompt Engine](${NISAR_STUDIO_LIVE_URL}/tools/ai-image-prompt-engine)** — Turn simple ideas into studio-grade visual prompts.
+- **[YouTube Script & Hook Writer](${NISAR_STUDIO_LIVE_URL}/tools/youtube-script-writer)** — Write retention hooks, timestamped scripts, and B-roll cues.
+- **[AI Prompt Engineer & Generator](${NISAR_STUDIO_LIVE_URL}/tools/prompt-generator)** — Build structured AI system prompts and guardrails.
 
 Explore all tools: ${NISAR_STUDIO_LIVE_URL}/tools
 GitHub Open Source: ${NISAR_GITHUB_URL}`;

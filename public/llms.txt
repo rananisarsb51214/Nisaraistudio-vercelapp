@@ -1,0 +1,20 @@
+# Nisar AI Studio — Super AI Tool Box
+
+> AI-powered creative, software, and digital solutions hub. "Build Smarter. Automate Better. Create More."
+
+## Core Platforms
+- [Nisar AI Studio (Super AI Tool Box)](https://nisaraistudio.vercel.app): Web platform offering AI productivity, SEO, content, and automation tools.
+- [Nova Mart by Nisar Studio](https://sites.google.com/view/nova-mart-by-nisar-studio/home): E-commerce store for smart gadgets (COD across Pakistan) & digital packs.
+
+## Super AI Tool Box Capabilities
+- AI Chat & Reasoning (Gemini & Claude powered) (`/chatbot`)
+- SEO & Backlink Auto-Detect (`/tools/backlink-auto-detect`, `/api/ai/backlink-detect`)
+- Real-Time Affiliate Link Converter (`/tools/affiliate-link-converter`, `/api/ai/affiliate-converter`)
+- Content, YouTube Script & Social Media Hook Generators (`/tools/ai-article-writer`, `/tools/youtube-script-writer`, `/tools/social-copy-synthesizer`)
+- Prompt Engineering & Code Assistance (`/tools/prompt-generator`, `/tools/autonomous-coding-agent`, `/tools/ai-code-reviewer`)
+- Agent Skills Hub (`/skills`) & Live Health Monitor (`/api/health`)
+
+## Digital Products & Support
+- [AI Tools Pack (Gumroad)](https://nisaraistudio.gumroad.com/l/svyfqs)
+- [50 E-Commerce Product Listing Templates](https://nisaraistudio.gumroad.com/l/amcoxw)
+- **WhatsApp Support:** +92 323 5052148 (https://wa.me/message/3PQMO4GW3X5CP1)

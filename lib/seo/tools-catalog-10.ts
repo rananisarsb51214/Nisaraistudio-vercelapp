@@ -464,6 +464,92 @@ export const TOOLS_CATALOG_10: SeoToolDefinition[] = [
     ],
     relatedSlugs: ['backlink-auto-detect', 'social-copy-synthesizer', 'ai-article-writer'],
   },
+  {
+    slug: 'youtube-script-writer',
+    name: 'YouTube Script & Hook Writer',
+    tagline: 'Write retention-focused YouTube hooks, timestamped video scripts, B-roll cues, and CTAs.',
+    endpoint: '/api/ai/youtube-script',
+    model: 'Gemini 4 Hydrogen',
+    runtimeModel: 'gemini-4-hydrogen',
+    status: 'Operational',
+    category: 'Video & YouTube',
+    seoTitle: 'AI YouTube Script Writer — Hooks, Timestamps & CTAs',
+    metaDescription:
+      'Generate high-retention YouTube video scripts, 15-second hooks, B-roll cues, and video titles in seconds with Nisar AI Studio.',
+    placeholder: 'Describe your YouTube video topic, target audience, duration (e.g. 8 min or 60s Short), and CTA...',
+    samplePrompt:
+      'Create an 8-minute YouTube tutorial script on "Automating Ecommerce Product Research with AI Agents & Firestore", including 3 title options and a 15-second intro hook.',
+    howToSteps: [
+      {
+        title: 'Enter Video Topic & Length',
+        description: 'Specify your YouTube video angle, viewer level, and target video duration.',
+      },
+      {
+        title: 'Stream Script & Visual Cues',
+        description: 'Receive 3 clickable titles, a 0–15s hook, timestamped sections, and B-roll prompts.',
+      },
+      {
+        title: 'Upload & Schedule',
+        description: 'Pair your finished video with the Vibe Studio YouTube Uploader for scheduled publishing.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does it work for both long-form YouTube videos and Shorts?',
+        answer:
+          'Yes. Specify 60-second Shorts or 8–15 minute tutorials in your prompt to adapt pacing and structure.',
+      },
+      {
+        question: 'Can I upload my finished video directly from Nisar AI Studio?',
+        answer:
+          'Yes, use the YouTube Upload tab in Vibe Studio inside the main dashboard for resumable uploads and scheduled publishing.',
+      },
+    ],
+    relatedSlugs: ['hashtag-generator', 'ai-image-prompt-engine', 'social-copy-synthesizer'],
+  },
+  {
+    slug: 'prompt-generator',
+    name: 'AI Prompt Engineer & Generator',
+    tagline: 'Transform rough ideas into structured system prompts with strict guardrails and schemas.',
+    endpoint: '/api/ai/prompt-generator',
+    model: 'Gemini 4 Hydrogen',
+    runtimeModel: 'gemini-4-hydrogen',
+    status: 'Operational',
+    category: 'Prompt Engineering',
+    seoTitle: 'AI Prompt Generator & System Prompt Optimizer',
+    metaDescription:
+      'Convert simple instructions into production-grade AI system prompts with clear roles, constraints, and output formats.',
+    placeholder: 'Describe what your AI assistant, workflow, or agent needs to do and any constraints...',
+    samplePrompt:
+      'Design a deterministic system prompt for a bilingual English and Roman Urdu customer support bot for an online store with order lookup rules.',
+    howToSteps: [
+      {
+        title: 'Describe Your Goal',
+        description: 'Share the task, target audience, tone, and any formatting or safety boundaries.',
+      },
+      {
+        title: 'Generate Structured Prompt',
+        description: 'Gemini builds Role, Objective, Constraints, Output Schema, and Edge-Case Guardrails.',
+      },
+      {
+        title: 'Deploy in Chatbot or Agent',
+        description: 'Paste the final prompt directly into Save-Memory Gemini Chatbot or Agent Evolver.',
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why use a structured system prompt instead of a single sentence?',
+        answer:
+          'Explicit constraints, output formatting rules, and fallback guardrails reduce hallucinations and keep outputs consistent.',
+      },
+      {
+        question: 'Can I reuse generated prompts in Nisar AI Studio agents?',
+        answer:
+          'Yes, copy the generated system prompt directly into Autonomous Agent Builder or your API prompts.',
+      },
+    ],
+    relatedSlugs: ['autonomous-coding-agent', 'ai-image-prompt-engine', 'ai-article-writer'],
+  },
 ];
 
 export function getSeoToolBySlug(slug: string): SeoToolDefinition | undefined {

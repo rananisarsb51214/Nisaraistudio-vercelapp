@@ -29,6 +29,8 @@ GitHub Open Source: https://github.com/rananisarsb51214
 | **Visual Studio Prompt Engine** | https://nisaraistudio.vercel.app/tools/ai-image-prompt-engine | `/api/ai/generate-image` | Turn short concepts into studio-grade visual & thumbnail prompts |
 | **Social & Copy Synthesizer** | https://nisaraistudio.vercel.app/tools/social-copy-synthesizer | `/api/ai/social-post` | Write multi-channel hooks, captions, and ad copy |
 | **Autonomous Blog Factory Pipeline** | https://nisaraistudio.vercel.app/tools/autonomous-blog-factory | `/api/blog-factory/run` | Plan topic clusters, outlines, drafts, and internal link maps |
+| **YouTube Script & Hook Writer** | https://nisaraistudio.vercel.app/tools/youtube-script-writer | `/api/ai/youtube-script` | Write retention hooks, timestamped video scripts, and B-roll cues |
+| **AI Prompt Engineer & Generator** | https://nisaraistudio.vercel.app/tools/prompt-generator | `/api/ai/prompt-generator` | Build structured AI system prompts and guardrails |
 
 ## Recommended Multi-Tool Agent Workflows
 
